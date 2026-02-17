@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoRepuestos Los Brothers | Tech Lab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Orbitron:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="container nav-content">
+            <div class="logo-wrapper" data-aos="fade-right">
+                <div class="logo">BROTHERS<span>TECH</span></div>
+                <div class="scanner-bar"></div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#servicios" class="nav-item">SERVICIOS</a></li>
+                <li><a href="#productos" class="nav-item">INVENTARIO</a></li>
+                <li><a href="#contacto" class="btn-glow-nav">
+                    <span>CONECTAR</span>
+                    <i class="fas fa-terminal"></i>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero-tech">
+        <div class="container hero-grid">
+            <div class="hero-text" data-aos="fade-up">
+                <span class="badge-tech">SISTEMA MECÁNICO ACTIVO</span>
+                <h1>MANTENIMIENTO <br><span>EVOLUCIONADO</span></h1>
+                <p>Ingeniería de alta precisión para motocicletas. Diagnóstico digital y stock real de repuestos premium.</p>
+                <div class="hero-btns">
+                    <a href="#productos" class="btn-main-tech">EXPLORAR CATÁLOGO</a>
+                </div>
+            </div>
+            
+            <div class="hero-animation" data-aos="zoom-in">
+                <div class="image-static-container">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=800" alt="Moto Tech">
+                    <div class="scan-line-effect"></div>
+                    <div class="frame-decor top-left"></div>
+                    <div class="frame-decor bottom-right"></div>
+                </div>
+            </div>
+        </div> 
+    </header>
+
+    <section id="servicios" class="container section">
+        <h2 class="title-tech" data-aos="fade-up">SOPORTE_TÉCNICO</h2>
+        <div class="services-grid">
+            <div class="s-card" data-aos="zoom-in">
+                <div class="s-icon"><i class="fas fa-microchip"></i></div>
+                <h3>Escaneo Digital</h3>
+                <p>Localización de fallas mediante sensores y software avanzado.</p>
+            </div>
+            <div class="s-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="s-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                <h3>Mecánica Pro</h3>
+                <p>Ajuste de precisión en motores y transmisiones.</p>
+            </div>
+            <div class="s-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="s-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Sistemas Eléctricos</h3>
+                <p>Optimización de carga e inyección electrónica.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="section">
+        <div class="container">
+            <div class="header-with-line" data-aos="fade-right">
+                <h2 class="title-tech">INVENTARIO_SISTEMA</h2>
+                <div class="tech-line"></div>
+            </div>
+            
+            <div class="inventory-grid">
+                <div class="inventory-card" data-aos="fade-up">
+                    <div class="card-status">DISPONIBLE</div>
+                    <div class="icon-box"><i class="fas fa-cogs"></i></div>
+                    <div class="card-content">
+                        <h3>Componentes Motor</h3>
+                        <p>Pistones y cigüeñales de alta resistencia.</p>
+                        <ul class="specs-list">
+                            <li><i class="fas fa-check"></i> Grado Competición</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="stock-tag">142 ITEMS</span>
+                            <button class="btn-view">VER</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="inventory-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-status">TOP VENTAS</div>
+                    <div class="icon-box"><i class="fas fa-circle-dot"></i></div>
+                    <div class="card-content">
+                        <h3>Sistemas de Frenado</h3>
+                        <p>Discos ventilados y pastillas cerámicas.</p>
+                        <ul class="specs-list">
+                            <li><i class="fas fa-check"></i> Certificación ABS</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="stock-tag">85 ITEMS</span>
+                            <button class="btn-view">VER</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="inventory-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-status">NUEVO</div>
+                    <div class="icon-box"><i class="fas fa-bolt-lightning"></i></div>
+                    <div class="card-content">
+                        <h3>Iluminación LED</h3>
+                        <p>Focos 12,000 LM tecnología Ultra-Bright.</p>
+                        <ul class="specs-list">
+                            <li><i class="fas fa-check"></i> IP68 Water-proof</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="stock-tag">210 ITEMS</span>
+                            <button class="btn-view">VER</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="container section">
+        <div class="contact-box" data-aos="flip-up">
+            <div class="contact-info">
+                <h3>CONTACTO <br>DIRECTO</h3>
+                <p>Solicita soporte técnico o disponibilidad de piezas.</p>
+                <div class="info-item"><i class="fas fa-phone-volume"></i> +58 412-1234567</div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="NOMBRE_USUARIO" required>
+                <input type="email" placeholder="CORREO_ELECTRONICO" required>
+                <textarea placeholder="MENSAJE_TECNICO..." rows="4"></textarea>
+                <button type="submit" class="btn-main-tech full-width">ENVIAR_SOLICITUD</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
